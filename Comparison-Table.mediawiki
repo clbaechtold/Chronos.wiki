@@ -15,7 +15,8 @@
 | align="center" style="background:#f0f0f0;"|'''Output Storage'''
 | align="center" style="background:#f0f0f0;"|'''Data Sources '''
 |-
-! scope = 'row' | Storm |Stream processing, micro-batch processing with Trident||Java, Ruby, Python, JavaScript, Perl ||At least once, exactly once for Trident ||Kafka, HBase, HDFS, Hive, Solr, Cassandra, JDBC, Redis, Event Hubs, Elasticsearch, MQTT, MongoDB, Kestrel ||Java 7+, Python 2.6+||Yes ||No ||Yahoo! Engineering, Intel Storm Benchmark, HiBench, FireHose||Nimbus||Homogeneous distribution||Yes, accessed in browser||Windows, OS X, Linux||HDFS, Hive, Solr, Cassandra, HBase, JDBC, Redis, Event Hubs, ElasticSearch,  MongoDB||Kestrel, RabbitMQ/AMQP, Kafka, JMS, Amazon Kinesis, HDFS, Hive, Solr, Cassandra, HBase, JDBC, Redis, Event Hubs, MQTT, MongoDB
+! scope = 'row' | Storm 
+| Stream processing, micro-batch processing with Trident||Java, Ruby, Python, JavaScript, Perl ||At least once, exactly once for Trident ||Kafka, HBase, HDFS, Hive, Solr, Cassandra, JDBC, Redis, Event Hubs, Elasticsearch, MQTT, MongoDB, Kestrel ||Java 7+, Python 2.6+||Yes ||No ||Yahoo! Engineering, Intel Storm Benchmark, HiBench, FireHose||Nimbus||Homogeneous distribution||Yes, accessed in browser||Windows, OS X, Linux||HDFS, Hive, Solr, Cassandra, HBase, JDBC, Redis, Event Hubs, ElasticSearch,  MongoDB||Kestrel, RabbitMQ/AMQP, Kafka, JMS, Amazon Kinesis, HDFS, Hive, Solr, Cassandra, HBase, JDBC, Redis, Event Hubs, MQTT, MongoDB
 |-
 | Heron ||Stream processing||Java, Python, Ruby, JavaScript, Perl ||Both at most and at least once ||Storm & all Storm compatible libraries||Java 7+, Python 2.6+||Yes ||Yes, Spout backpressure ||Yahoo! Engineering, Intel Storm Benchmark, HiBench, RTAC, FireHose ||Aurora, Mesos, Slurm, YARN, Local ||Optimized ||Yes, accessed in browser||OS X, Linux||Graphite,  Scribe, JSON files||Kestrel, RabbitMQ/AMQP, Kafka, JMS, Amazon Kinesis, any database 
 |-
