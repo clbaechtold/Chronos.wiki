@@ -1,0 +1,29 @@
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Platform'''
+| align="center" style="background:#f0f0f0;"|'''Computation Model '''
+| align="center" style="background:#f0f0f0;"|'''Programming Languages Supported for Analytics '''
+| align="center" style="background:#f0f0f0;"|'''Guaranteed Data Processing '''
+| align="center" style="background:#f0f0f0;"|'''Compatible Libraries '''
+| align="center" style="background:#f0f0f0;"|'''Dependencies'''
+| align="center" style="background:#f0f0f0;"|'''AWS Uploader/  Compatibility '''
+| align="center" style="background:#f0f0f0;"|'''Backpressure'''
+| align="center" style="background:#f0f0f0;"|'''Compatible Benchmarks '''
+| align="center" style="background:#f0f0f0;"|'''Schedulers '''
+| align="center" style="background:#f0f0f0;"|''' Resource Allocation Strategy  '''
+| align="center" style="background:#f0f0f0;"|'''UI/Visual Interface '''
+| align="center" style="background:#f0f0f0;"|'''Operating System Requirements'''
+| align="center" style="background:#f0f0f0;"|'''Output Storage'''
+| align="center" style="background:#f0f0f0;"|'''Data Sources '''
+|-
+| Storm ||Stream processing, micro-batch processing with Trident||Java, Ruby, Python, JavaScript, Perl ||At least once, exactly once for Trident ||Kafka, HBase, HDFS, Hive, Solr, Cassandra, JDBC, Redis, Event Hubs, Elasticsearch, MQTT, MongoDB, Kestrel ||Java 7+, Python 2.6+||Yes ||No ||Yahoo! Engineering, Intel Storm Benchmark, HiBench, FireHose||Nimbus||Homogeneous distribution||Yes, accessed in browser||Windows, OS X, Linux||HDFS, Hive, Solr, Cassandra, HBase, JDBC, Redis, Event Hubs, ElasticSearch,  MongoDB||Kestrel, RabbitMQ/AMQP, Kafka, JMS, Amazon Kinesis, HDFS, Hive, Solr, Cassandra, HBase, JDBC, Redis, Event Hubs, MQTT, MongoDB
+|-
+| Heron ||Stream processing||Java, Python, Ruby, JavaScript, Perl ||Both at most and at least once ||Storm & all Storm compatible libraries||Java 7+, Python 2.6+||Yes ||Yes, Spout backpressure ||Yahoo! Engineering, Intel Storm Benchmark, HiBench, RTAC, FireHose ||Aurora, Mesos, Slurm, YARN, Local ||Optimized ||Yes, accessed in browser||OS X, Linux||Graphite,  Scribe, JSON files||Kestrel, RabbitMQ/AMQP, Kafka, JMS, Amazon Kinesis, any database 
+|-
+| Spark Streaming ||Micro-batch processing||Scala, Java, Python ||Exactly once ||SQL, Spark SQL, Machine Learning Library, GraphX, SparkR ||Java 7+, Python 2.6+/3.4+, Scala 2.11 ||Yes ||Yes, Spout backpressure ||Yahoo! Engineering, HiBench, FireHose||YARN, Mesos, Standalone||Homogeneous distribution by default but there is a YARN-dynamic allocation mechanism ||Yes, accessed in browser||Windows, OS X, Linux||HDFS, databases||Kafka, Flume, HDFS/F3, Kinesis, TCP sockets
+|-
+| Flink ||Stream and batch processing||Java and Scala ||Exactly once ||CEP, Machine Learning Library,  Gelly, Table API, SQL, FlinkML ||Java 6+ , Scala 2.11||Yes ||Yes, TCP backpressure ||Yahoo! Engineering, HiBench||YARN, Mesos, Standalone||Homogeneous distribution, YARN-dynamic allocation possible||Yes, accessed in browser||Windows, OS X, Linux||HDFS, HBase, Kafka, Flume, RabbitMQ||Kafka, RabbitMQ, Flume, Twitter Streaming API
+|-
+| IBM Streams||Stream processing||Stream Processing Language (SPL), Java, C++, Scala (wrappers for other languages such as Python, R, etc.)||At least once and exactly once for some use cases||R analytics, HBase, Spark Machine Learning Library, Kafka, JMS, XMS, MQTT, JDBC, HDFS, Parquet, REST, JMX, RE2, Solr, MongoDB||Java 6+||Yes ||Yes||IBM E-mail Benchmarks, Linear Road, FireHose||YARN, IBM Platform Symphony||Dyanmic, custom, optimized||Yes, includes drag operators and dynamic visualization||Red Hat Enterprise Linux (RHEL), Community Enterprise Operating System (CentOS)||HDFS, Solr, Cassandra, HBase, ODBC and JDBC databases, MongoDB, Redis, IBM Cloudant, Memcached, IBM DB2, & more||Kafka, JMS, MQTT, JDBC, ODBC, HDFS, Solr, MongoDB, MySQL, Microsoft SQL Server, IBM DB2, IBM Informix, IBM PureData System Oracle, Memcached, Redis, Cassandra, IBM Cloudant, TCP/IP, UDP/IP, HTTP, FTP, RSS, POSIX, & more
+|-
+| Waterslide ||Stream processing||C, C++||???||???||???||Yes ||???||FireHose||???||Optimized ||???||Linux||JSON, XML, SQL||???
+|}
