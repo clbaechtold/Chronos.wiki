@@ -1,5 +1,5 @@
-{| {{table}}
-|+ style="text-align: left;" |'''Comparison of Streaming Platforms'''
+{| class="wikitable"
+|+ style="text-align:left;" | '''Comparison of Streaming Platforms'''
 | align="center" style="background:#f0f0f0;"|'''Platform'''
 | align="center" style="background:#f0f0f0;"|'''Computation Model '''
 | align="center" style="background:#f0f0f0;"|'''Programming Languages Supported for Analytics '''
